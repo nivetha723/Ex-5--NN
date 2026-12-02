@@ -1,5 +1,5 @@
-H3>ENTER YOUR NAME: Nivetha N
-<H3>ENTER YOUR REGISTER NO:212225040290
+## ENTER YOUR NAME: Nivetha N
+## ENTER YOUR REGISTER NO:212225040290
 <H3>EX. NO.5</H3>
 <H3>DATE:</H3>
 <H1 ALIGN =CENTER>Implementation of XOR  using RBF</H1>
@@ -35,7 +35,6 @@ Step 7: Plot the Input space and Hidden space of RBF NN for XOR classification.
 
 <H3>PROGRAM:
 ``
-
 import numpy as np
 import matplotlib.pyplot as plt
 def gaussian_rbf(x, landmark, gamma=1):
